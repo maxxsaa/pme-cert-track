@@ -1,0 +1,11 @@
+Less than 5 personas to be made.
+
+We can segment in many ways: sector, role (HR or director for example), which certificate (only consider VCA and ISO9001), do they know about the fact they need a certificate, and do they already have another provider?
+
+The two last ones were emphasized in the meeting. 
+
+We must invent fake profiles for example: Marc, Director of X Inc., does not know how to certificate but knows he has to because his customers are asking him if he is accredidated. 
+
+The whole point of creating those personas is that they will act as a base for the automation process: assigning those personas to people of the database to customize the mails sent etc. 
+
+So, you gotta think this with some global thinking: they will be used later, so make them in a way that they're gonna be useful and easy to use. 

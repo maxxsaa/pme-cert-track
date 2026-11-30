@@ -1,0 +1,30 @@
+# Secrets & local env
+.venv/
+.env
+.env.*
+*.pem
+**/mp-secret
+**/oauth-client.json
+**/application_default_credentials.json
+
+# macOS / Office locks
+.DS_Store
+~$*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Nested git (track/ is also published separately to GitHub Pages)
+track/.git/
+
+# FORBIDDEN in this repo — real lead database (never commit)
+DATABASE.xlsx
+DATABASE.xls
+DATABASE.csv
+**/DATABASE.xlsx
+
+# Local analytics / gcloud configs if copied here
+.gcloud-pme-cert/
+mpc/

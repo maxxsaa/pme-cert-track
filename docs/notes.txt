@@ -1,0 +1,31 @@
+Meeting PME Cert 12/11
+
+1. Accès Excel: il va donner les droits de modification sans autoriser le téléchargement. 
+2. Personas: on a présenté les 3 personas - basés sur les tailles d’entreprise. PME Cert est principalement actif chez les entreprises de moins de 200 salariés. Mehdi a validé ce qu’on a fait « pile ce qu’il fallait ». Dani: on a fait une segmentation, pas un persona d’après lui. 
+Exemple de Dani: le client veut gagner une offre, et pour cela, cela nécessite d’avoir le label VCA. Il insiste sur le fait que les clients ne sont pas renseignés. Il faut s’interroger plutôt sur ce qu’il veut/dont il a besoin. Ce que peut faire PME Cert: des attestations temporaires pour dire que le client a signé un contrat pour obtenir une certification. C’est une attente du client, qui sert d’intermédiaire. Dani insiste de mettre le problème qu’on résout au centre de notre persona - et au centre du sujet de nos mails par extension. « Vous avez besoin d’un certificat VCA pour votre appel d’offres ? PME Cert peut vous aider » comme entête de mail par exemple. 
+Autre persona:qqn ayant déjà le certificat mais autre part que chez PME Cert. 
+Dernier persona qui n’est juste pas au courant qu’il existe un VCA. 
+
+Redéfinition de nos objectifs:
+Pas de scraping de nouvelles données. Cependant, on va envoyer de nouveaux messages. 
+Funnel de ventes: avant, pendant, après rendez-vous. Notre travail se concentre sur le pré-rendez-vous. 
+Mehdi veut qu’on soit actif et contacte les clients, en reprenant le travail d’autres étudiants. 
+Pour Dani, le but c’est pas d’appeler. Mais après plusieurs tentatives ratées, il faut appeler.
+TOUT notre travail a pour objectif d’obterir un premier rendez-vous. 
+Appel comme dernier recours. Il veut aussi tracer le fait que le message soit ouvert ou non.
+
+Pour le prochain meeting: prendre la liste des dix premiers clients et on se met à leur place. Préparer des mails pour eux. 
+En général, schématiser le funnel pour la prochaine réunion: structure générale de la prise de contact (première mail, relance, .. , appel en dernier recours). En plus, création de mails modulables (et comment). Enfin, analytics à tracker: avoir lu le mail, conversion. 
+-> Inclusion de CTA dans chaque mail. Connection à un calendrier pour prendre rdv par exemple.
+-> Etablir les KPI: réception, lecture du mail, réponses, réponses positives ou non. 
+Bonus: définir les pitchs d’appels, mais pas pressant. 
+
+Pour rappel: 
+Nous faisons un projet d'automation pour PME Cert (société belge de certification).
+Nous avons accès à leur base de données de leads (linkedin et/ou téléphone et/ou mail + role + société)
+Le but du projet est de mettre en place une automatisation partielle de leur funnel de contact de leads, et le tester. 
+Leur méthode de contact consiste à envoyer un premier mail, puis un ou plusieurs autres, et finalement un appel si aucune réponse. 
+L'indicateur de victoire pour notre partie: le nombre de clients décidant d'accepter un rendez-vous.
+Nous ne prenons pas en charge ce qui se passe au delà.
+
+
