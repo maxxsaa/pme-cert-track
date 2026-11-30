@@ -29,7 +29,7 @@ Détail diapo par diapo : **`docs/slides-catalog.md`**.
 
 1. Humain pose `statut = pret` dans Excel OneDrive (`suivi.xlsx`, table `Suivi`)
 2. Flux Power Automate **Envoyer les lignes prêtes** → Outlook (CTA = hop GA4)
-3. Clic → page `track/` → GA4 + FormSubmit (`PMECERT-CLIC`)
+3. Clic → page hop (racine du repo / GitHub Pages) → GA4 + FormSubmit (`PMECERT-CLIC`)
 4. Flux **Noter les retours** → `· clic` / `réponse à lire` dans Excel
 5. Humain qualifie ; fin au RDV accepté → PME Cert
 
@@ -41,7 +41,7 @@ Détails : `mvp/README.md`.
 | --- | --- |
 | `docs/` | Cadrage, dictionnaire, catalogue slides, notes tech |
 | `mvp/` | Essai local + doc des flux live |
-| `track/` | Page hop (GA4 + FormSubmit) — aussi publiée en GitHub Pages |
+| `index.html` (+ `confirme.html`, `logo.png`) | Page hop (GA4 + FormSubmit), racine du repo pour GitHub Pages |
 | `scripts/` | Générateurs de brouillons PowerPoint |
 | `archive/` | Versions antérieures et captures |
 | `fonts/` | Police Onest |

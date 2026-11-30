@@ -15,7 +15,7 @@
 3. Première fois : ouvrir le mail d’activation FormSubmit reçu sur `max.salomon@ulb.be` et confirmer (une fois).
 
 ## Tracker
-Repo Pages : `track/` → https://maxxsaa.github.io/pme-cert-track/
+Hop à la racine du dépôt → https://maxxsaa.github.io/pme-cert-track/
 
 ## Hors scope essai
 DATABASE.xlsx, Airtable (production), HTTP premium Power Automate.

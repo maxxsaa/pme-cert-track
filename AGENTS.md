@@ -34,7 +34,7 @@ Excel suivi.xlsx (statut=pret)
 Flux PA utiles : **Envoyer les lignes prêtes**, **Noter les retours**.  
 Orphelin à ignorer/supprimer : **Button -> HTTP** (test premium).
 
-Source hop : dossier `track/` (aussi déployé en Pages sur le repo `pme-cert-track`).
+Source hop : fichiers à la **racine** (`index.html`, `confirme.html`, `logo.png`, `gas-clic.gs`) — GitHub Pages sur le repo unique `maxxsaa/pme-cert-track` (`https://maxxsaa.github.io/pme-cert-track/`).
 
 ## Présentations
 

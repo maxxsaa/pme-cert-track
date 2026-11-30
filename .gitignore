@@ -16,9 +16,6 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Nested git (track/ is also published separately to GitHub Pages)
-track/.git/
-
 # FORBIDDEN in this repo — real lead database (never commit)
 DATABASE.xlsx
 DATABASE.xls
