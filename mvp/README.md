@@ -12,7 +12,7 @@
 ## Pont clic → Excel (sans HTTP premium)
 1. La page hop envoie un e-mail via FormSubmit, sujet `PMECERT-CLIC {id} {societe}`.
 2. **Noter les retours** reconnaît `pmecert-clic` et ajoute `· clic` + horodatage.
-3. Première fois : ouvrir le mail d’activation FormSubmit reçu sur `max.salomon@ulb.be` et confirmer (une fois).
+3. Première fois : ouvrir le mail d’activation FormSubmit reçu sur `certification@pme-cert.be` et confirmer (une fois).
 
 ## Tracker
 Hop à la racine du dépôt → https://maxxsaa.github.io/pme-cert-track/
